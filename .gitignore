@@ -110,4 +110,7 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+# Ignore CLAUDE.md
+CLAUDE.md
+
 # End
